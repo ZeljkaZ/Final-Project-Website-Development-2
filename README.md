@@ -16,7 +16,7 @@ The tutorial provided the starting point and guided the development of the appli
 
 ## Live Application and Source Code
 
-- **Deployed application:** https://fullstack-project-acme-dashboard.vercel.app/dashboard
+- **Deployed application:** https://fullstack-project-acme-dashboard.vercel.app/
 - **GitHub repository:** https://github.com/ZeljkaZ/Final-Project-Website-Development-2
 
 ## Technologies Used
